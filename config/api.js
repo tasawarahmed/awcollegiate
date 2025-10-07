@@ -1,0 +1,1 @@
+export const BASE_URL = "https://awcollegiate.tasawarahmed-db.pk/api";
